@@ -1,6 +1,8 @@
 package abstraction;
 
-public class Parrot extends Bird{
+import interfaceConcept.Flyable;
+
+public class Parrot extends Bird implements Flyable {
     public Parrot(String name) {
         super(name);
     }
@@ -26,5 +28,11 @@ public class Parrot extends Bird{
     public void roam() {
         System.out.println(getName()+" stucked in sky");
 
+    }
+
+
+    @Override
+    public void flying(String a) {
+        System.out.println(getName()+ " cant fly high");
     }
 }

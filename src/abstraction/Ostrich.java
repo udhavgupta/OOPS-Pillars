@@ -1,6 +1,8 @@
 package abstraction;
 
-public class Ostrich extends Bird{
+import interfaceConcept.Flyable;
+
+public class Ostrich extends Bird implements Flyable {
     public Ostrich(String name) {
         super(name);
     }
@@ -27,5 +29,11 @@ public class Ostrich extends Bird{
     public void roam() {
         System.out.println(getName()+" roams the whole sky");
 
+    }
+
+
+    @Override
+    public void flying(String a) {
+        System.out.println(getName()+ " can fly very high");
     }
 }
